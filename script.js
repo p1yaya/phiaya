@@ -24,7 +24,12 @@ const yearEl = document.getElementById('year');
     { code: 'DCIT 26', subject: 'activity', title: 'Activity 2', date: '2026-09-12', type: 'PDF',
           url: 'files/dcit26_act2.pdf', images: ['files/dcit26_act2.jpg']
       },
-
+    { code: 'DCIT 26', subject: 'quiz', title: 'Software Review & Inspection', date: '2026-11-24', type: 'Image',
+          url: 'files/dcit26_quiz4.jpg', images: ['files/dcit26_quiz4.jpg']
+      },
+    { code: 'DCIT 26', subject: 'quiz', title: 'Advanced Software Architecture & Design Principles', date: '2026-11-29', type: 'Image',
+          url: 'files/dcit26_quiz5.jpg', images: ['files/dcit26_quiz5.jpg']
+      },
     // Example with a real linked file and a thumbnail image:
     // { code:'ART 101', subject:'laboratory', title:'Color Theory Exercise', date:'2026-04-10',
     //   type:'PDF', url:'files/color-theory-lab.pdf', image:'files/color-theory-lab-thumb.jpg' },
