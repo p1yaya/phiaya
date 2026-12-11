@@ -18,6 +18,9 @@ const yearEl = document.getElementById('year');
     { code: 'DCIT 26', subject: 'exam', title: 'Midterm Exam', date: '2026-10-06', type: 'Image',
           url: 'files/dcit26_midtermexam.jpg', images: ['files/dcit26_midtermexam.jpg']
       },
+    { code: 'DCIT 26', subject: 'exam', title: 'Final Exam / Final Project', date: '2026-12-11', type: 'PDF',
+          url: 'files/dcit26_finalproject.pdf', images: ['files/dcit26_finalproject.jpg']
+      },
     { code: 'DCIT 26', subject: 'activity', title: 'Activity 1', date: '2026-09-12', type: 'PDF',
           url: 'files/dcit26_act1.pdf', images: ['files/dcit26_act1.jpg']
       },
